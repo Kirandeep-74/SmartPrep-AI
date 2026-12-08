@@ -1,0 +1,1015 @@
+
+/* =====================================
+   GLOBAL STYLING
+===================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0b0915;
+  color: #ffffff;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  border-radius: 9px;
+  padding: 13px 20px;
+  background: #8055e8;
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #986fff;
+  transform: translateY(-2px);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* =====================================
+   SIDEBAR
+===================================== */
+
+.sidebar {
+  width: 250px;
+  min-width: 250px;
+  background: #131020;
+  padding: 28px 18px;
+  border-right: 1px solid #29223e;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  color: #b69cff;
+  font-size: 22px;
+  margin-bottom: 45px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar nav a {
+  color: #aaa3bd;
+  text-decoration: none;
+  padding: 14px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+  background: #30234d;
+  color: #ffffff;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+  padding: 15px 5px;
+}
+
+.avatar {
+  background: #8055e8;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+}
+
+.profile p {
+  color: #9e96b2;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+/* =====================================
+   MAIN DASHBOARD
+===================================== */
+
+.main {
+  flex: 1;
+  min-width: 0;
+  padding: 35px;
+  overflow-x: hidden;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 20px;
+}
+
+header h1 {
+  font-size: 30px;
+}
+
+header p {
+  color: #aaa3bd;
+  margin-top: 8px;
+}
+
+.start-btn {
+  white-space: nowrap;
+}
+
+.welcome {
+  background: linear-gradient(120deg, #35215c, #211638, #171126);
+  border: 1px solid #49316f;
+  border-radius: 18px;
+  padding: 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 245px;
+}
+
+.welcome span {
+  color: #c3aaff;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.welcome h2 {
+  font-size: 34px;
+  margin: 14px 0;
+}
+
+.welcome p {
+  color: #c5bed5;
+  max-width: 530px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.welcome-icon {
+  font-size: 95px;
+  padding: 15px;
+}
+
+.section-title {
+  font-size: 21px;
+  margin: 35px 0 18px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.stat-card,
+.module-card {
+  background: #171326;
+  border: 1px solid #2c2540;
+  border-radius: 14px;
+  padding: 22px;
+  transition: 0.3s;
+}
+
+.stat-card:hover,
+.module-card:hover {
+  transform: translateY(-5px);
+  border-color: #8055e8;
+}
+
+.stat-card span,
+.module-card span {
+  font-size: 27px;
+}
+
+.stat-card p {
+  color: #aaa3bd;
+  margin: 13px 0;
+}
+
+.stat-card h2 {
+  font-size: 27px;
+}
+
+.modules {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.module-card h3 {
+  margin: 15px 0 10px;
+}
+
+.module-card p {
+  color: #aaa3bd;
+  line-height: 1.6;
+  min-height: 50px;
+  margin-bottom: 17px;
+}
+
+.module-card a {
+  color: #b69cff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.module-card a:hover {
+  color: #ffffff;
+}
+
+/* =====================================
+   BACKEND STATUS
+===================================== */
+
+.server-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #171f25;
+  color: #8df0b0;
+  border: 1px solid #285b3c;
+  padding: 12px 18px;
+  border-radius: 10px;
+  margin-top: 22px;
+  font-size: 14px;
+}
+
+.status-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #35df79;
+  box-shadow: 0 0 10px #35df79;
+}
+
+/* =====================================
+   COMMON PAGE HEADINGS
+===================================== */
+
+.interview-heading,
+.aptitude-heading,
+.performance-heading {
+  margin-bottom: 30px;
+}
+
+.interview-heading h1,
+.aptitude-heading h1,
+.performance-heading h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.interview-heading p,
+.aptitude-heading p,
+.performance-heading p {
+  color: #aaa3bd;
+  line-height: 1.6;
+}
+
+/* =====================================
+   MOCK INTERVIEW
+===================================== */
+
+.interview-page,
+.aptitude-page {
+  padding: 30px 0;
+}
+
+.setup-card,
+.question-card {
+  max-width: 750px;
+  background: #171326;
+  border: 1px solid #34284e;
+  border-radius: 18px;
+  padding: 30px;
+}
+
+.setup-card h2 {
+  margin-bottom: 25px;
+}
+
+.setup-card label {
+  display: block;
+  margin: 18px 0 10px;
+  color: #c5bed5;
+}
+
+.setup-card select {
+  width: 100%;
+  padding: 14px;
+  background: #211a32;
+  color: white;
+  border: 1px solid #49316f;
+  border-radius: 9px;
+  outline: none;
+}
+
+.setup-card button {
+  margin-top: 25px;
+  width: 100%;
+}
+
+.question-top {
+  display: flex;
+  justify-content: space-between;
+  color: #b69cff;
+  margin-bottom: 30px;
+  gap: 15px;
+}
+
+.question-number {
+  color: #aaa3bd;
+  margin-bottom: 15px;
+}
+
+.question-card h2 {
+  font-size: 23px;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.question-card textarea {
+  width: 100%;
+  min-height: 140px;
+  background: #211a32;
+  border: 1px solid #49316f;
+  color: white;
+  padding: 16px;
+  border-radius: 10px;
+  resize: vertical;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+}
+
+.question-card textarea:focus {
+  border-color: #986fff;
+}
+
+.interview-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+
+.interview-actions button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.reset-btn {
+  background: #342b46;
+}
+
+.feedback-box {
+  background: #211a32;
+  border-left: 4px solid #986fff;
+  padding: 18px;
+  margin-top: 25px;
+  border-radius: 8px;
+}
+
+.feedback-box h3 {
+  color: #b69cff;
+  margin-bottom: 10px;
+}
+
+.feedback-box p {
+  color: #d1cadd;
+  line-height: 1.6;
+}
+
+.next-btn {
+  margin-top: 20px;
+}
+
+/* =====================================
+   APTITUDE TEST
+===================================== */
+
+.aptitude-card {
+  max-width: 750px;
+  background: #171326;
+  border: 1px solid #34284e;
+  border-radius: 18px;
+  padding: 35px;
+}
+
+.aptitude-icon,
+.result-icon {
+  font-size: 55px;
+  margin-bottom: 20px;
+}
+
+.aptitude-card > h2 {
+  margin-bottom: 20px;
+}
+
+.aptitude-card > p {
+  color: #aaa3bd;
+  margin: 14px 0;
+}
+
+.aptitude-card > button {
+  margin-top: 25px;
+}
+
+.aptitude-top {
+  display: flex;
+  justify-content: space-between;
+  color: #b69cff;
+  margin-bottom: 25px;
+}
+
+.progress-track {
+  height: 8px;
+  background: #302743;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #986fff;
+  border-radius: 10px;
+  transition: width 0.3s;
+}
+
+.aptitude-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.aptitude-options button {
+  background: #211a32;
+  border: 1px solid #49316f;
+  text-align: left;
+  padding: 17px;
+}
+
+.aptitude-options button:hover,
+.aptitude-options button.selected-option {
+  background: #49316f;
+  border-color: #986fff;
+}
+
+.next-question-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.result-card {
+  text-align: center;
+  padding: 45px 25px;
+}
+
+.result-card h1 {
+  margin-bottom: 12px;
+}
+
+.result-card h2 {
+  font-size: 45px;
+  color: #b69cff;
+  margin: 20px 0;
+}
+
+.result-card h3 {
+  margin-bottom: 15px;
+  color: #8df0b0;
+}
+
+/* =====================================
+   TECHNICAL PREPARATION
+===================================== */
+
+.technical-page {
+  padding: 25px 0;
+}
+
+.technical-page h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.technical-page > p {
+  color: #aaa3bd;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.technical-page input,
+.technical-page select {
+  width: 100%;
+  max-width: 600px;
+  padding: 14px 16px;
+  margin: 10px 0 20px;
+  background: #211a32;
+  border: 1px solid #49316f;
+  color: #ffffff;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+}
+
+.technical-page input:focus,
+.technical-page select:focus {
+  border-color: #986fff;
+}
+
+.technical-page button {
+  margin: 5px;
+}
+
+.technical-page h2,
+.technical-page h3 {
+  margin: 18px 0 12px;
+}
+
+.technical-page > div {
+  margin-bottom: 20px;
+}
+
+.technical-page > div > div {
+  background: #171326;
+  border: 1px solid #34284e;
+  border-radius: 12px;
+  padding: 18px;
+  margin: 12px 0;
+  transition: 0.3s;
+}
+
+.technical-page > div > div:hover {
+  border-color: #8055e8;
+  transform: translateY(-2px);
+}
+
+.technical-page p {
+  color: #c5bed5;
+  line-height: 1.6;
+}
+
+/* =====================================
+   RESUME ANALYZER
+===================================== */
+
+.resume-page {
+  padding: 25px 0;
+}
+
+.resume-page h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.resume-page > p {
+  color: #aaa3bd;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.resume-page input[type="file"] {
+  display: block;
+  width: 100%;
+  max-width: 650px;
+  padding: 20px;
+  margin: 20px 0;
+  color: #c5bed5;
+  background: #171326;
+  border: 1px dashed #8055e8;
+  border-radius: 14px;
+}
+
+.resume-page button {
+  margin: 10px 0;
+}
+
+.resume-page > div {
+  max-width: 850px;
+  background: #171326;
+  border: 1px solid #34284e;
+  border-radius: 15px;
+  padding: 22px;
+  margin: 18px 0;
+}
+
+.resume-page h2,
+.resume-page h3 {
+  margin-bottom: 14px;
+}
+
+.resume-page p,
+.resume-page li {
+  color: #c5bed5;
+  line-height: 1.8;
+}
+
+.resume-page ul {
+  padding-left: 22px;
+  margin-top: 12px;
+}
+
+/* =====================================
+   CODING PRACTICE
+===================================== */
+
+.coding-page {
+  padding: 25px 0;
+}
+
+.coding-page h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.coding-page > p {
+  color: #aaa3bd;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.coding-page > div {
+  max-width: 900px;
+  background: #171326;
+  border: 1px solid #34284e;
+  border-radius: 15px;
+  padding: 25px;
+  margin: 18px 0;
+}
+
+.coding-page h2,
+.coding-page h3 {
+  margin-bottom: 15px;
+}
+
+.coding-page p {
+  color: #c5bed5;
+  line-height: 1.7;
+}
+
+.coding-page textarea {
+  width: 100%;
+  min-height: 220px;
+  padding: 18px;
+  margin: 18px 0;
+  background: #0d0b16;
+  color: #d7c9ff;
+  border: 1px solid #49316f;
+  border-radius: 10px;
+  outline: none;
+  resize: vertical;
+  font-family: Consolas, monospace;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.coding-page textarea:focus {
+  border-color: #986fff;
+}
+
+.coding-page button {
+  margin: 6px;
+}
+
+.coding-page pre {
+  background: #0d0b16;
+  color: #b69cff;
+  border: 1px solid #34284e;
+  border-radius: 10px;
+  padding: 16px;
+  overflow-x: auto;
+  margin: 15px 0;
+}
+
+/* =====================================
+   PERFORMANCE DASHBOARD
+===================================== */
+
+.performance-page {
+  padding: 25px 0;
+}
+
+.performance-heading h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.performance-heading p {
+  color: #aaa3bd;
+  line-height: 1.6;
+}
+
+.performance-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin: 25px 0;
+}
+
+.performance-card {
+  background: #171326;
+  border: 1px solid #34284e;
+  border-radius: 15px;
+  padding: 22px;
+  transition: 0.3s;
+}
+
+.performance-card:hover {
+  transform: translateY(-5px);
+  border-color: #8055e8;
+}
+
+.performance-icon {
+  color: #b69cff;
+  margin-bottom: 15px;
+}
+
+.performance-card p {
+  color: #aaa3bd;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.performance-card h2 {
+  font-size: 29px;
+  color: #ffffff;
+}
+
+.performance-chart-card {
+  background: #171326;
+  border: 1px solid #34284e;
+  border-radius: 16px;
+  padding: 25px;
+  margin: 25px 0;
+}
+
+.performance-chart-card h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.performance-chart-card > p {
+  color: #aaa3bd;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.performance-chart {
+  width: 100%;
+  height: 300px;
+  margin-top: 20px;
+}
+
+.performance-empty {
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.performance-empty span {
+  font-size: 45px;
+}
+
+.performance-empty h3 {
+  margin: 12px 0;
+  color: #ffffff;
+}
+
+.performance-empty p {
+  color: #aaa3bd;
+  line-height: 1.6;
+  max-width: 500px;
+  margin: auto;
+}
+
+.achievement-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 22px;
+}
+
+.achievement-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: rgba(167, 139, 250, 0.08);
+  border: 1px solid rgba(167, 139, 250, 0.2);
+  padding: 20px;
+  border-radius: 14px;
+}
+
+.achievement-item span {
+  font-size: 30px;
+}
+
+.achievement-item p {
+  color: #aaa3bd;
+  margin: 0 0 8px;
+}
+
+.achievement-item h2 {
+  color: #ffffff;
+  margin: 0;
+}
+
+.performance-tip {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  background: linear-gradient(120deg, #30234d, #211638);
+  border: 1px solid #49316f;
+  border-radius: 14px;
+  padding: 22px;
+  margin: 25px 0;
+  color: #b69cff;
+}
+
+.performance-tip h3 {
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.performance-tip p {
+  color: #c5bed5;
+  line-height: 1.6;
+}
+
+.performance-note {
+  color: #8f879f;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-top: 15px;
+}
+
+/* =====================================
+   GENERAL INPUTS
+===================================== */
+
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #986fff;
+}
+
+::placeholder {
+  color: #8f879f;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1100px) {
+  .stats,
+  .performance-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sidebar {
+    width: 220px;
+    min-width: 220px;
+  }
+}
+
+@media (max-width: 900px) {
+  .main {
+    padding: 25px;
+  }
+
+  .welcome h2 {
+    font-size: 29px;
+  }
+
+  .performance-chart {
+    height: 270px;
+  }
+}
+
+@media (max-width: 650px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-width: 0;
+    padding: 20px;
+  }
+
+  .sidebar h2 {
+    margin-bottom: 20px;
+  }
+
+  .sidebar nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .sidebar nav a {
+    padding: 11px;
+    font-size: 13px;
+  }
+
+  .profile {
+    margin-top: 20px;
+  }
+
+  .main {
+    padding: 20px;
+  }
+
+  header {
+    align-items: flex-start;
+    gap: 15px;
+    flex-direction: column;
+  }
+
+  header h1 {
+    font-size: 26px;
+  }
+
+  .welcome {
+    padding: 25px;
+  }
+
+  .welcome-icon {
+    display: none;
+  }
+
+  .welcome h2 {
+    font-size: 27px;
+  }
+
+  .stats,
+  .modules,
+  .performance-cards,
+  .achievement-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .aptitude-options {
+    grid-template-columns: 1fr;
+  }
+
+  .aptitude-card,
+  .setup-card,
+  .question-card {
+    padding: 22px;
+  }
+
+  .performance-chart {
+    height: 250px;
+  }
+
+  .interview-actions {
+    flex-direction: column;
+  }
+
+  .interview-actions button {
+    justify-content: center;
+  }
+
+  .question-card h2 {
+    font-size: 20px;
+  }
+
+  .performance-tip {
+    padding: 17px;
+  }
+}
