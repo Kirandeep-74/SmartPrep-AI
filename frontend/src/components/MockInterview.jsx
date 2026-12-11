@@ -56,6 +56,8 @@ function MockInterview() {
       'interviewHistory',
       JSON.stringify(history)
     )
+  
+  window.dispatchEvent(new Event('storage'))
   }
 
   const nextQuestion = () => {

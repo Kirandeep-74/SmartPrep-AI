@@ -126,6 +126,8 @@ function AptitudeTest() {
       'aptitudeHistory',
       JSON.stringify(history)
     )
+  
+  window.dispatchEvent(new Event('storage'))
   }
 
   const finishTest = () => {

@@ -86,6 +86,7 @@ function CodingPractice() {
         JSON.stringify(history)
       )
     }
+  window.dispatchEvent(new Event('storage'))
   }
 
   // Sample evaluator for the four built-in exercises.
